@@ -1,0 +1,65 @@
+# Core Telegram Bot Libraries
+pyrogram==2.0.106
+TgCrypto==1.2.5
+py-tgcalls==0.9.7
+pytgcalls
+
+# YouTube & Media Download
+yt-dlp
+youtube-search-python
+youtube-search
+
+# Audio Processing
+pydub
+ffmpeg-python
+
+# Async & HTTP
+aiohttp==3.9.1
+aiofiles
+asyncio
+requests==2.31.0
+
+# Environment & Configuration
+python-dotenv==1.0.0
+pyyaml==6.0.1
+
+# Database Support (Optional)
+pymongo==4.6.0
+motor
+redis==5.0.1
+sqlalchemy==2.0.23
+
+# Logging & Monitoring
+loguru==0.7.2
+colorama==0.4.6
+tqdm==4.66.1
+
+# Scheduling & Task Management
+apscheduler==3.10.4
+schedule==1.2.0
+
+# Utilities
+python-dateutil==2.8.2
+pytz==2023.3
+validators==0.22.0
+psutil==5.9.6
+
+# Image Processing (Thumbnails)
+pillow==10.1.0
+
+# Data Handling
+pandas==2.1.4
+
+# Security
+cryptography==41.0.7
+
+# File Management
+watchdog==3.0.0
+filelock==3.13.1
+
+# Spotify Support (Optional)
+spotipy
+
+# Additional Features
+beautifulsoup4
+lxml
